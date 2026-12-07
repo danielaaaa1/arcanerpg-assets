@@ -192,6 +192,15 @@ button{font:inherit;color:inherit;margin:0}
 .narrow .tools{right:14px;bottom:14px}
 .narrow .hint,.narrow .credit{display:none}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+/* telas menores (em telas grandes nada muda) */
+@media (max-width:1500px), (max-height:800px){
+  :host(:not(.full)){height:max(760px,min(92vh,900px))}
+  .wrap:not(.narrow) .side{left:12px;width:260px}
+  .wrap:not(.narrow) .sidetoggle{left:12px}
+  .wrap:not(.narrow) .tools{right:12px;bottom:12px}
+  .pin .b{width:22px;height:22px}
+  .pin .b *{scale:.8}
+}
 `;
 
 var HTML=`
